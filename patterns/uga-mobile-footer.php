@@ -8,7 +8,7 @@
  * Block Types: core/group
  */
 ?>
-<!-- wp:group {"className":"uga_mobile_footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"0","right":"0"},"blockGap":"0"},"layout":{"selfStretch":"fill","flexSize":null},"color":{"background":"#000000"},"border":{"top":{"color":"var:preset|color|custom-bulldog-red","width":"1px"},"right":[],"bottom":[],"left":[]},"background":{"backgroundImage":{"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/background-arch.90a37034.jpg' ) ) ?>","id":1088,"source":"file","title":"background-arch.90a37034"},"backgroundPosition":"50% 0"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"patternName":"caes-brand/uga-footer-mobile","name":"UGA Footer Mobile","categories":["footers"],"blockVisibility":{"viewport":{"desktop":false,"tablet":false}}},"className":"uga_mobile_footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"0","right":"0"},"blockGap":"0"},"layout":{"selfStretch":"fill","flexSize":null},"color":{"background":"#000000"},"border":{"top":{"color":"var:preset|color|custom-bulldog-red","width":"1px"},"right":[],"bottom":[],"left":[]},"background":{"backgroundImage":{"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/background-arch.90a37034.jpg' ) ) ?>","id":1088,"source":"file","title":"background-arch.90a37034"},"backgroundPosition":"50% 0"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group uga_mobile_footer has-background" style="border-top-color:var(--wp--preset--color--custom-bulldog-red);border-top-width:1px;background-color:#000000;padding-top:var(--wp--preset--spacing--60);padding-right:0;padding-bottom:var(--wp--preset--spacing--60);padding-left:0"><!-- wp:group {"style":{"spacing":{"padding":{"right":"0","left":"0","top":"0","bottom":"0"}},"layout":{"selfStretch":"fixed","flexSize":"100%"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","orientation":"vertical","verticalAlignment":"top"}} -->
 <div class="wp-block-group" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:group {"style":{"spacing":{"blockGap":"0"},"layout":{"selfStretch":"fixed","flexSize":"40%"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
 <div class="wp-block-group"><!-- wp:image {"width":"158px","height":"auto","sizeSlug":"full","linkDestination":"none"} -->
@@ -46,7 +46,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"#ffffff99"}}},"typography":{"fontSize":"12px"},"color":{"text":"#ffffff99"}},"fontFamily":"merriweather"} -->
-<p class="has-text-color has-link-color has-merriweather-font-family" style="color:#ffffff99;font-size:12px"><a class="has-text-color has-link-color has-merriweather-font-family" style="color:#ffffff99;font-size:12px" href="https://uga.teamdynamix.com/TDClient/3190/eitsclientportal/Requests/TicketRequests/NewForm?ID=7tC59R-FSCY_&RequestorType=Service">Report an Accessibility Barrier</a></p>
+<p class="has-text-color has-link-color has-merriweather-font-family" style="color:#ffffff99;font-size:12px"><a class="has-text-color has-link-color has-merriweather-font-family" style="color:#ffffff99;font-size:12px" href="https://uga.teamdynamix.com/TDClient/3190/eitsclientportal/Requests/TicketRequests/NewForm?ID=7tC59R-FSCY_&amp;RequestorType=Service">Report an Accessibility Barrier</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"#ffffff99"}}},"typography":{"fontSize":"12px"},"color":{"text":"#ffffff99"}},"fontFamily":"merriweather"} -->
@@ -58,8 +58,8 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff99"}}},"color":{"text":"#ffffff99"}},"fontSize":"large","fontFamily":"merriweather"} -->
-<p class="has-text-align-center has-text-color has-link-color has-merriweather-font-family has-large-font-size" style="color:#ffffff99">#UGA on </p>
+<div class="wp-block-group"><!-- wp:paragraph {"className":"has-merriweather-font-family","style":{"elements":{"link":{"color":{"text":"#ffffff99"}}},"color":{"text":"#ffffff99"},"typography":{"textAlign":"center"}},"fontSize":"large"} -->
+<p class="has-text-align-center has-merriweather-font-family has-text-color has-link-color has-large-font-size" style="color:#ffffff99">#UGA on </p>
 <!-- /wp:paragraph -->
 
 <!-- wp:social-links {"customIconColor":"#ffffff99","iconColorValue":"#ffffff99","customIconBackgroundColor":"#12121200","iconBackgroundColorValue":"#12121200","openInNewTab":true,"className":"is-style-default social-icons"} -->
