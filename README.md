@@ -17,6 +17,7 @@ A WordPress theme for the University of Georgia College of Agricultural and Envi
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 2.3.5 | 2026-12-11 | Move Privacy link to the middle column of the desktop footer |
 | 2.3.4 | 2026-12-11 | Footer layout updates from Megan: desktop and mobile footers hide by screen size, more padding on desktop |
 | 2.3.3 | 2026-12-11 | Add Reporting Discrimination or Harassment link to footer |
 | 2.3.2 | 2026-04-23 | Add accessibility barrier link to footer |
